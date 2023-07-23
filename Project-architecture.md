@@ -1,1 +1,2 @@
-![architecture drawio](https://github.com/jha0402/panr/assets/67306416/51cd0e79-f616-4f7a-9f80-233dd29b5a2c)
+
+![architecture drawio (1)](https://github.com/jha0402/panr/assets/67306416/a03558b5-28f6-4d44-8430-c65929957d7e)
